@@ -6,4 +6,8 @@ $regularExpression .= "(\:[0-9]{2,5})?"; // Port Check
 $regularExpression .= "(\/([a-z0-9+\$_-]\.?)+)*\/?"; // Path Check
 $regularExpression .= "(\?[a-z+&\$_.-][a-z0-9;:@&%=+\/\$_.-]*)?"; // GET Query String Check
 $regularExpression .= "(#[a-z_.-][a-z0-9+\$_.-]*)?"; // Anchor Check
+
+VEYA
+
+^(?:http(s)|ftp?:\\/\\/)?[\\w.-]+(?:\\.[\\w\\.-]+)+[\\w\\-\\._~:/?#[\\]@!\\$&'\\(\\)\\*\\+,;=.]+$
 ````
