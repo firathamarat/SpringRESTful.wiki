@@ -10,4 +10,7 @@ $regularExpression .= "(#[a-z_.-][a-z0-9+\$_.-]*)?"; // Anchor Check
 VEYA
 
 ^(?:http(s)|ftp?:\\/\\/)?[\\w.-]+(?:\\.[\\w\\.-]+)+[\\w\\-\\._~:/?#[\\]@!\\$&'\\(\\)\\*\\+,;=.]+$
+
+denemek için:
+https://www.regextester.com
 ````
